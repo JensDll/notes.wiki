@@ -70,7 +70,7 @@ GET <ReturnUrl>
 - The identity server cookies are now set
   [`user` is `ClaimsPrincipal`](https://github.com/DuendeSoftware/IdentityServer/blob/6.2.3/src/IdentityServer/Endpoints/AuthorizeCallbackEndpoint.cs#L48).
   When calling `httpContext.SignInAsync` the `IdentityServerAuthenticationService` automatically adds the `idsrv.session`
-  cookie to the response, if it doesn't exist:
+  cookie to the response, if it doesn't exist. See
   [here](https://github.com/DuendeSoftware/IdentityServer/blob/6.2.3/src/IdentityServer/Hosting/IdentityServerAuthenticationService.cs#L59)
   :arrow_right: [here](https://github.com/DuendeSoftware/IdentityServer/blob/6.2.3/src/IdentityServer/Services/Default/DefaultUserSession.cs#L190)
   :arrow_right: [here](https://github.com/DuendeSoftware/IdentityServer/blob/6.2.3/src/IdentityServer/Services/Default/DefaultUserSession.cs#L286)
