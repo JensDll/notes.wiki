@@ -16,7 +16,7 @@ location: https://localhost:5000/connect/authorize
     &code_challenge=C70BcyZ82C2lcQ2gT40-2K5S7cQ5DF4Ygi5XilXrabQ
     &code_challenge_method=S256
     &nonce=638181060396063249.ODY2NjFhNTYtYzM0MC00MGRjLThkZDktYzQ3MDIwY2M3YzdjZjBiOWQxNTktZjEyOC00OTg1LWE3NjYtNmU3NDBjOTkyZGMz
-    &state=CfDJ8OypQUa7rIxNuB4u50A__Ny8MX6ZzzjMauKgAo7WfmLY6abTxX9js3CFxEJXedMIPK7tOzZmQVEnDjDty-4ew5v-bHf3tb-FTeQCAcz-YE8r4R27zlNqpUa4pchxMrXY91pdILZzctBFShx0waquMJb8SiNCYXSP8qs60cKuw738He6Xwzn0iChgw4FxbP2wz5Jg4mypHVsjlkudDEyzBmzF3BnStiiPo3z3de8tq0PUDB6Y0Rq4j4P0nkUgmMHuuFNGfseb59w6AypG6c-xV-epzwPlM8Zjd0povIW11vHHVnCTjUZZUp8xiHcU3hz98ObNqyEdcK4ZzwjqxNkIDl-G2cU5HwSxsxNXQtR72IKvCkiAO7ZhYcJ4vKcSXwzi4g
+    &state=CfDJ8OypQUa7rIxNuB4u50A__NxOrsJeuNNuDbKbHSIC6s8HwP6EH4zard...
     &x-client-SKU=ID_NETSTANDARD2_0
     &x-client-ver=6.15.1.0
 ```
@@ -37,7 +37,7 @@ location: https://localhost:5000/login
        %26scope%3Dopenid%2520profile%2520offline_access%2520session.read
        %26code_challenge%3DC70BcyZ82C2lcQ2gT40-2K5S7cQ5DF4Ygi5XilXrabQ
        %26code_challenge_method%3DS256%26nonce%3D638181060396063249.ODY2NjFhNTYtYzM0MC00MGRjLThkZDktYzQ3MDIwY2M3YzdjZjBiOWQxNTktZjEyOC00OTg1LWE3NjYtNmU3NDBjOTkyZGMz
-       %26state%3DCfDJ8OypQUa7rIxNuB4u50A__Ny8MX6ZzzjMauKgAo7WfmLY6abTxX9js3CFxEJXedMIPK7tOzZmQVEnDjDty-4ew5v-bHf3tb-FTeQCAcz-YE8r4R27zlNqpUa4pchxMrXY91pdILZzctBFShx0waquMJb8SiNCYXSP8qs60cKuw738He6Xwzn0iChgw4FxbP2wz5Jg4mypHVsjlkudDEyzBmzF3BnStiiPo3z3de8tq0PUDB6Y0Rq4j4P0nkUgmMHuuFNGfseb59w6AypG6c-xV-epzwPlM8Zjd0povIW11vHHVnCTjUZZUp8xiHcU3hz98ObNqyEdcK4ZzwjqxNkIDl-G2cU5HwSxsxNXQtR72IKvCkiAO7ZhYcJ4vKcSXwzi4g
+       %26state%3DCfDJ8OypQUa7rIxNuB4u50A__NxOrsJeuNNuDbKbHSIC6s8HwP6EH4zard...
        %26x-client-SKU%3DID_NETSTANDARD2_0
        %26x-client-ver%3D6.15.1.0
 ```
@@ -112,8 +112,8 @@ HTTP 302 Found
 location: https://localhost:5010/signin-bff
     ?code=F0D412D957BC43E86A654875878E6AF59A4A2928653686CABCF65B5C390E8C89-1
     &scope=openid%20profile%20offline_access%20session.read
-    &state=CfDJ8OypQUa7rIxNuB4u50A__NxJoPEWComABLtXRzE8oHK4L5PLI5d_O9I4J0PARXS8GRi2W_4QPCLeqIsaWRvVmhq3a118l2BjsDRtpBvqTePVGU4o8aF7f_XTojWwL5ZVbC0YIaIYyJYfuOdy738VnXkP_uJ4qnH4frpdUqIdKrzXMhd4YPFtNXCcwhfMlCL2KCEshhYxKtFfqEk1f8e5FD1Ax26Fqz21ERSYiyLkVffFXBVGog5LEcq4JNpBrC8atD_WbntugcqLhA7WqZ5uKeWag0SiWNz6BI3pOuEVxDCAHs-oAFp_oOJGk1BWRF9CFMhyWFKXYPvCk8Ls3hP2SmuvQiyQBi4LAxbbVidVcgWWDjOvaBTWvehWX-3tClhQ8Q
-    &session_state=stBZsjn19D-NG9aXXsnQfuK7u86xOSaeZBeq_0WzVDg.35463F3A01E82B3F7B29E61C3666C1A5
+    &state=CfDJ8OypQUa7rIxNuB4u50A__NxOrsJeuNNuDbKbHSIC6s8HwP6EH4zard...
+    &session_state=dTNBzYl7jmjCRQTdJDmh4-S1PIhEvqpLFWmzhordGiw.22F134F3DF7218A0D5271DBC4C4A37D6
     &iss=https%3A%2F%2Flocalhost%3A5000
 set-cookie: ConsentResponse.RHeRAj6umHoc2VOZ2XqjeITgctjAzfP_MQIuaJWh7Po=.; expires=Fri, 31 Dec 1999 23:00:00 GMT; path=/; secure; httponly
 set-cookie: idsrv=CfDJ8OypQUa7rIxNuB4u50A__Nxrcv-RV...; path=/; secure; samesite=none; httponly
