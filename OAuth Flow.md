@@ -88,7 +88,7 @@ GET <ReturnUrl>
   is, for example, used by the
   [`TokenRequestValidator`](https://github.com/DuendeSoftware/IdentityServer/blob/6.2.3/src/IdentityServer/Validation/Default/TokenRequestValidator.cs#L254)
   to implement
-  [PKCE](https://www.rfc-editor.org/rfc/rfc7636)
+  [PKCE](https://www.rfc-editor.org/rfc/rfc7636). See in particular [section 4.4](https://www.rfc-editor.org/rfc/rfc7636#section-4.4)
 - The `code` query parameter in the response points to the persisted `ValidatedAuthorizeRequest`
   in storage. It is added to the response
   [here](https://github.com/DuendeSoftware/IdentityServer/blob/6.2.3/src/IdentityServer/Endpoints/AuthorizeEndpointBase.cs#L144)
@@ -132,7 +132,10 @@ GET https://localhost:5010/signin-bff...
   [here](https://github.com/dotnet/aspnetcore/blob/v7.0.5/src/Security/Authentication/OpenIdConnect/src/OpenIdConnectHandler.cs#L706)
   :arrow_right: [here](https://github.com/dotnet/aspnetcore/blob/v7.0.5/src/Security/Authentication/OpenIdConnect/src/OpenIdConnectHandler.cs#L1248).
   `Options.SecurityTokenValidator` is
-  [`JwtSecurityTokenHandler`](https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet/blob/v6.26.1/src/System.IdentityModel.Tokens.Jwt/JwtSecurityTokenHandler.cs#L835)
+  [`JwtSecurityTokenHandler`](https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet/blob/v6.26.1/src/System.IdentityModel.Tokens.Jwt/JwtSecurityTokenHandler.cs#L835).
+  Alternatively, it can be retrieved from the user info endpoint
+  [here](https://github.com/dotnet/aspnetcore/blob/v7.0.5/src/Security/Authentication/OpenIdConnect/src/OpenIdConnectHandler.cs#L759)
+  :arrow_right: [here](https://github.com/dotnet/aspnetcore/blob/v7.0.5/src/Security/Authentication/OpenIdConnect/src/OpenIdConnectHandler.cs#L884)
 
 ```text
 HTTP 302 Found
