@@ -1,8 +1,6 @@
-# OAuth Flow
+# Identity Server
 
-## Identity Server
-
-### Login
+## Login
 
 ```text
 GET https://localhost:5010/bff/login
