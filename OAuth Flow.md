@@ -123,6 +123,17 @@ set-cookie: idsrv=CfDJ8OypQUa7rIxNuB4u50A__Nxrcv-RV...; path=/; secure; samesite
 GET https://localhost:5010/signin-bff...
 ```
 
+- The by [Data Protection APIs](https://learn.microsoft.com/en-gb/aspnet/core/security/data-protection/using-data-protection?view=aspnetcore-7.0)
+  protected state parameter includes the roundtripped `code_verifier` value for PKCE.
+  It is read from the authorization response [here](https://github.com/dotnet/aspnetcore/blob/v7.0.5/src/Security/Authentication/OpenIdConnect/src/OpenIdConnectHandler.cs#L556)
+- The `ClaimsPrinciple` used to
+  [sign-in](https://github.com/dotnet/aspnetcore/blob/v7.0.5/src/Security/Authentication/Core/src/RemoteAuthenticationHandler.cs#L162)
+  `__Host-bff` is read from the ID Token
+  [here](https://github.com/dotnet/aspnetcore/blob/v7.0.5/src/Security/Authentication/OpenIdConnect/src/OpenIdConnectHandler.cs#L706)
+  :arrow_right: [here](https://github.com/dotnet/aspnetcore/blob/v7.0.5/src/Security/Authentication/OpenIdConnect/src/OpenIdConnectHandler.cs#L1248).
+  `Options.SecurityTokenValidator` is
+  [`JwtSecurityTokenHandler`](https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet/blob/v6.26.1/src/System.IdentityModel.Tokens.Jwt/JwtSecurityTokenHandler.cs#L835)
+
 ```text
 HTTP 302 Found
 location: /
